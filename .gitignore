@@ -1,0 +1,13 @@
+# Data (provided by the course, not ours to redistribute, and large)
+data/
+*.zip
+
+# Generated files
+submission*.csv
+results/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
