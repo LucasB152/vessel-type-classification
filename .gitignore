@@ -4,6 +4,7 @@ data/
 
 # Generated files
 submission*.csv
+tuning_results.csv
 results/
 
 # Python
@@ -11,3 +12,6 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .venv/
+
+# Editor
+.vscode/

@@ -19,6 +19,7 @@ def load_data(data_dir=DATA_DIR):
     test_static = read("test_static.csv", index_col="track_id")
     return train_tracks, train_static, train_labels, test_tracks, test_static
 
+
 EARTH_RADIUS_KM = 6371
 STOPPED_SPEED = 0.5
 TURN_THRESHOLD = 10
@@ -126,7 +127,3 @@ if __name__ == "__main__":
     features = compute_features(train_tracks, train_static)
     print(f"=== features — shape {features.shape} ===")
     print(features.head().T.to_string())
-
-    train_labels = train_labels.loc[features.index]
-    expected_outputs = train_labels["label"]
-    groups = train_labels["vessel_id"]

@@ -8,8 +8,9 @@ from geo_encoder import GeoClassShare, track_cells
 from vessel_link import SameVesselLinker
 
 VALIDATION_SIZE = 0.2
-N_BAGS = 5              
+N_BAGS = 5
 BAG_SAMPLES = 0.8
+
 
 def geo_encoders(tracks, vessel_ids):
     slow = tracks[tracks["sog"] < 3]

@@ -25,7 +25,7 @@ def class_shares_per_cell(cells, labels, smoothing):
     """
     onehot = pd.get_dummies(labels).astype(float)
     visits = cells[cells["track_id"].isin(labels.index)]
-    counts = onehot.loc[visits["track_id"]].groupby(visits["cell"].values).sum() 
+    counts = onehot.loc[visits["track_id"]].groupby(visits["cell"].values).sum()
     global_share = onehot.mean()
     shares = (counts + smoothing * global_share).div(counts.sum(axis=1) + smoothing, axis=0)
     return shares, global_share
